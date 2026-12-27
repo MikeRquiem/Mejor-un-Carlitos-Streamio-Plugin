@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-27T18:19:47.585Z",
+  "source": "Wikidata SPARQL + MediaWiki wbgetentities API",
+  "uniqueMovies": 860,
+  "oscarCategories": {
+    "Mejor Película": 98,
+    "Mejor Dirección": 95,
+    "Mejor Película Internacional": 71,
+    "Mejor Película Animada": 25,
+    "Mejor Guion Original": 83,
+    "Mejor Guion Adaptado": 92,
+    "Mejor Fotografía": 67,
+    "Mejor Documental": 84,
+    "Mejor Banda Sonora": 53,
+    "Mejores Efectos Visuales": 49
+  },
+  "festivals": {
+    "Palma de Oro (Cannes)": 84,
+    "León de Oro (Venecia)": 68,
+    "Oso de Oro (Berlín)": 90,
+    "Globo de Oro (Drama)": 28,
+    "Globo de Oro (Comedia o Musical)": 12,
+    "BAFTA (Mejor Película)": 50,
+    "Premio Goya (Mejor Película)": 12,
+    "Premio Ariel (Mejor Película)": 21
+  },
+  "oscarNominees": 142
+}
