@@ -1,0 +1,15 @@
+{
+  "name": "stremio-premios-addon",
+  "version": "2.1.0",
+  "description": "Mejor un Carlitos: addon de Stremio con catálogos de premios de cine por categoría de los Óscars, décadas y festivales internacionales.",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js",
+    "fetch": "node scripts/fetch-wikidata.js",
+    "build": "node scripts/build-static.js",
+    "refresh": "node scripts/fetch-wikidata.js && node scripts/build-static.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
