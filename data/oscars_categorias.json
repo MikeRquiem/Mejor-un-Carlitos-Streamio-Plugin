@@ -1,0 +1,5041 @@
+{
+  "Mejor Película": [
+    {
+      "id": "tt30144839",
+      "name": "Una batalla tras otra",
+      "award": "Mejor Película",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt28607951",
+      "name": "Anora",
+      "award": "Mejor Película",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt15398776",
+      "name": "Oppenheimer",
+      "award": "Mejor Película",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6710474",
+      "name": "Everything Everywhere All at Once",
+      "award": "Mejor Película",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt10366460",
+      "name": "Coda",
+      "award": "Mejor Película",
+      "year": "2022",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt9770150",
+      "name": "Nomadland",
+      "award": "Mejor Película",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6751668",
+      "name": "Parásitos",
+      "award": "Mejor Película",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6966692",
+      "name": "Green Book",
+      "award": "Mejor Película",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5580390",
+      "name": "La forma del agua",
+      "award": "Mejor Película",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt4975722",
+      "name": "Luz de luna",
+      "award": "Mejor Película",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1895587",
+      "name": "Spotlight",
+      "award": "Mejor Película",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2562232",
+      "name": "Birdman",
+      "award": "Mejor Película",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2024544",
+      "name": "12 Años de esclavitud",
+      "award": "Mejor Película",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1024648",
+      "name": "Argo",
+      "award": "Mejor Película",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1655442",
+      "name": "The Artist",
+      "award": "Mejor Película",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1504320",
+      "name": "El discurso del rey",
+      "award": "Mejor Película",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0887912",
+      "name": "The Hurt Locker",
+      "award": "Mejor Película",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1010048",
+      "name": "Slumdog Millionaire",
+      "award": "Mejor Película",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0477348",
+      "name": "No Country for Old Men",
+      "award": "Mejor Película",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0407887",
+      "name": "Los infiltrados",
+      "award": "Mejor Película",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0375679",
+      "name": "Crash",
+      "award": "Mejor Película",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0405159",
+      "name": "Million Dollar Baby",
+      "award": "Mejor Película",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167260",
+      "name": "El Señor de los Anillos: el retorno del Rey",
+      "award": "Mejor Película",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0299658",
+      "name": "Chicago",
+      "award": "Mejor Película",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0268978",
+      "name": "A Beautiful Mind",
+      "award": "Mejor Película",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0172495",
+      "name": "Gladiator",
+      "award": "Mejor Película",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0169547",
+      "name": "American Beauty",
+      "award": "Mejor Película",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0138097",
+      "name": "Shakespeare in Love",
+      "award": "Mejor Película",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0120338",
+      "name": "Titanic",
+      "award": "Mejor Película",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116209",
+      "name": "El paciente inglés",
+      "award": "Mejor Película",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112573",
+      "name": "Braveheart",
+      "award": "Mejor Película",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "award": "Mejor Película",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0108052",
+      "name": "La lista de Schindler",
+      "award": "Mejor Película",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0105695",
+      "name": "Unforgiven",
+      "award": "Mejor Película",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102926",
+      "name": "The Silence of the Lambs",
+      "award": "Mejor Película",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099348",
+      "name": "Dances with Wolves",
+      "award": "Mejor Película",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097239",
+      "name": "Driving Miss Daisy",
+      "award": "Mejor Película",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095953",
+      "name": "Rain Man",
+      "award": "Mejor Película",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093389",
+      "name": "El último emperador",
+      "award": "Mejor Película",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0091763",
+      "name": "Platoon",
+      "award": "Mejor Película",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089755",
+      "name": "Out of Africa",
+      "award": "Mejor Película",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086879",
+      "name": "Amadeus",
+      "award": "Mejor Película",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086425",
+      "name": "La fuerza del cariño",
+      "award": "Mejor Película",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083987",
+      "name": "Gandhi",
+      "award": "Mejor Película",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082158",
+      "name": "Chariots of Fire",
+      "award": "Mejor Película",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0081283",
+      "name": "Ordinary People",
+      "award": "Mejor Película",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0079417",
+      "name": "Kramer vs. Kramer",
+      "award": "Mejor Película",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077416",
+      "name": "The Deer Hunter",
+      "award": "Mejor Película",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075686",
+      "name": "Annie Hall",
+      "award": "Mejor Película",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075148",
+      "name": "Rocky",
+      "award": "Mejor Película",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0073486",
+      "name": "Alguien voló sobre el nido del cuco",
+      "award": "Mejor Película",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071562",
+      "name": "The Godfather Part II",
+      "award": "Mejor Película",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070735",
+      "name": "El golpe",
+      "award": "Mejor Película",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068646",
+      "name": "El padrino",
+      "award": "Mejor Película",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067116",
+      "name": "The French Connection",
+      "award": "Mejor Película",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066206",
+      "name": "Patton",
+      "award": "Mejor Película",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064665",
+      "name": "Midnight Cowboy",
+      "award": "Mejor Película",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063385",
+      "name": "Oliver",
+      "award": "Mejor Película",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061811",
+      "name": "In the Heat of the Night",
+      "award": "Mejor Película",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060665",
+      "name": "A Man for All Seasons",
+      "award": "Mejor Película",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059742",
+      "name": "Sonrisas y Lágrimas",
+      "award": "Mejor Película",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058385",
+      "name": "My Fair Lady",
+      "award": "Mejor Película",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057590",
+      "name": "Tom Jones",
+      "award": "Mejor Película",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056172",
+      "name": "Lawrence de Arabia",
+      "award": "Mejor Película",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055614",
+      "name": "West Side Story",
+      "award": "Mejor Película",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053604",
+      "name": "The Apartment",
+      "award": "Mejor Película",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0052618",
+      "name": "Ben-Hur",
+      "award": "Mejor Película",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0051658",
+      "name": "Gigi",
+      "award": "Mejor Película",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050212",
+      "name": "El puente sobre el río Kwai",
+      "award": "Mejor Película",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048960",
+      "name": "La vuelta al mundo en ochenta días",
+      "award": "Mejor Película",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048356",
+      "name": "Marty",
+      "award": "Mejor Película",
+      "year": "1956",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0047296",
+      "name": "On the Waterfront",
+      "award": "Mejor Película",
+      "year": "1955",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0045793",
+      "name": "De aquí a la eternidad",
+      "award": "Mejor Película",
+      "year": "1954",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0044672",
+      "name": "El mayor espectáculo del mundo",
+      "award": "Mejor Película",
+      "year": "1953",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043278",
+      "name": "An american in Paris",
+      "award": "Mejor Película",
+      "year": "1952",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0042192",
+      "name": "Eva al desnudo",
+      "award": "Mejor Película",
+      "year": "1951",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0041113",
+      "name": "All the King's Men",
+      "award": "Mejor Película",
+      "year": "1950",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0040416",
+      "name": "Hamlet",
+      "award": "Mejor Película",
+      "year": "1949",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0039416",
+      "name": "Gentleman's Agreement",
+      "award": "Mejor Película",
+      "year": "1948",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036868",
+      "name": "Los mejores años de nuestra vida",
+      "award": "Mejor Película",
+      "year": "1947",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0037884",
+      "name": "Días sin huella",
+      "award": "Mejor Película",
+      "year": "1946",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036872",
+      "name": "Siguiendo mi camino",
+      "award": "Mejor Película",
+      "year": "1945",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0034583",
+      "name": "Casablanca",
+      "award": "Mejor Película",
+      "year": "1944",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035093",
+      "name": "La señora Miniver",
+      "award": "Mejor Película",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0033729",
+      "name": "¡Qué verde era mi valle!",
+      "award": "Mejor Película",
+      "year": "1942",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0032976",
+      "name": "Rebecca",
+      "award": "Mejor Película",
+      "year": "1941",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0031381",
+      "name": "Lo que el viento se llevó",
+      "award": "Mejor Película",
+      "year": "1940",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0030993",
+      "name": "You can't take it with you",
+      "award": "Mejor Película",
+      "year": "1939",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0029146",
+      "name": "The Life of Emile Zola",
+      "award": "Mejor Película",
+      "year": "1938",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0027698",
+      "name": "El gran Ziegfeld",
+      "award": "Mejor Película",
+      "year": "1937",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0026752",
+      "name": "Mutiny on the Bounty",
+      "award": "Mejor Película",
+      "year": "1936",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0025316",
+      "name": "Sucedió una noche",
+      "award": "Mejor Película",
+      "year": "1935",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0023876",
+      "name": "Cabalgata",
+      "award": "Mejor Película",
+      "year": "1934",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0022958",
+      "name": "Grand Hotel",
+      "award": "Mejor Película",
+      "year": "1932",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0021746",
+      "name": "Cimarrón",
+      "award": "Mejor Película",
+      "year": "1931",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0019729",
+      "name": "La melodía de Broadway",
+      "award": "Mejor Película",
+      "year": "1930",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0020629",
+      "name": "Sin novedad en el frente",
+      "award": "Mejor Película",
+      "year": "1930",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0018578",
+      "name": "Alas",
+      "award": "Mejor Película",
+      "year": "1929",
+      "decade": "1920s"
+    }
+  ],
+  "Mejor Dirección": [
+    {
+      "id": "tt30144839",
+      "name": "Una batalla tras otra",
+      "award": "Mejor Dirección",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt28607951",
+      "name": "Anora",
+      "award": "Mejor Dirección",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt15398776",
+      "name": "Oppenheimer",
+      "award": "Mejor Dirección",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt9770150",
+      "name": "Nomadland",
+      "award": "Mejor Dirección",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6751668",
+      "name": "Parásitos",
+      "award": "Mejor Dirección",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6155172",
+      "name": "Roma",
+      "award": "Mejor Dirección",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5580390",
+      "name": "La forma del agua",
+      "award": "Mejor Dirección",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3783958",
+      "name": "La La Land",
+      "award": "Mejor Dirección",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1663202",
+      "name": "The Revenant",
+      "award": "Mejor Dirección",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2562232",
+      "name": "Birdman",
+      "award": "Mejor Dirección",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "award": "Mejor Dirección",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0454876",
+      "name": "Life of Pi",
+      "award": "Mejor Dirección",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1655442",
+      "name": "The Artist",
+      "award": "Mejor Dirección",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1504320",
+      "name": "El discurso del rey",
+      "award": "Mejor Dirección",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0887912",
+      "name": "The Hurt Locker",
+      "award": "Mejor Dirección",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1010048",
+      "name": "Slumdog Millionaire",
+      "award": "Mejor Dirección",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0477348",
+      "name": "No Country for Old Men",
+      "award": "Mejor Dirección",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0407887",
+      "name": "Los infiltrados",
+      "award": "Mejor Dirección",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0388795",
+      "name": "Brokeback Mountain",
+      "award": "Mejor Dirección",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0405159",
+      "name": "Million Dollar Baby",
+      "award": "Mejor Dirección",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167260",
+      "name": "El Señor de los Anillos: el retorno del Rey",
+      "award": "Mejor Dirección",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0253474",
+      "name": "El pianista",
+      "award": "Mejor Dirección",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0268978",
+      "name": "A Beautiful Mind",
+      "award": "Mejor Dirección",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0181865",
+      "name": "Traffic",
+      "award": "Mejor Dirección",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0169547",
+      "name": "American Beauty",
+      "award": "Mejor Dirección",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120815",
+      "name": "Salvar al soldado Ryan",
+      "award": "Mejor Dirección",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0120338",
+      "name": "Titanic",
+      "award": "Mejor Dirección",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116209",
+      "name": "El paciente inglés",
+      "award": "Mejor Dirección",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112573",
+      "name": "Braveheart",
+      "award": "Mejor Dirección",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "award": "Mejor Dirección",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0108052",
+      "name": "La lista de Schindler",
+      "award": "Mejor Dirección",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0105695",
+      "name": "Unforgiven",
+      "award": "Mejor Dirección",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102926",
+      "name": "The Silence of the Lambs",
+      "award": "Mejor Dirección",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099348",
+      "name": "Dances with Wolves",
+      "award": "Mejor Dirección",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0096969",
+      "name": "Nacido el 4 de julio",
+      "award": "Mejor Dirección",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095953",
+      "name": "Rain Man",
+      "award": "Mejor Dirección",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093389",
+      "name": "El último emperador",
+      "award": "Mejor Dirección",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0091763",
+      "name": "Platoon",
+      "award": "Mejor Dirección",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089755",
+      "name": "Out of Africa",
+      "award": "Mejor Dirección",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086879",
+      "name": "Amadeus",
+      "award": "Mejor Dirección",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086425",
+      "name": "La fuerza del cariño",
+      "award": "Mejor Dirección",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083987",
+      "name": "Gandhi",
+      "award": "Mejor Dirección",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082979",
+      "name": "Reds",
+      "award": "Mejor Dirección",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0081283",
+      "name": "Ordinary People",
+      "award": "Mejor Dirección",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0079417",
+      "name": "Kramer vs. Kramer",
+      "award": "Mejor Dirección",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077416",
+      "name": "The Deer Hunter",
+      "award": "Mejor Dirección",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075686",
+      "name": "Annie Hall",
+      "award": "Mejor Dirección",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075148",
+      "name": "Rocky",
+      "award": "Mejor Dirección",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0073486",
+      "name": "Alguien voló sobre el nido del cuco",
+      "award": "Mejor Dirección",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071562",
+      "name": "The Godfather Part II",
+      "award": "Mejor Dirección",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070735",
+      "name": "El golpe",
+      "award": "Mejor Dirección",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068327",
+      "name": "Cabaret",
+      "award": "Mejor Dirección",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067116",
+      "name": "The French Connection",
+      "award": "Mejor Dirección",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066206",
+      "name": "Patton",
+      "award": "Mejor Dirección",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064665",
+      "name": "Midnight Cowboy",
+      "award": "Mejor Dirección",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063385",
+      "name": "Oliver",
+      "award": "Mejor Dirección",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061722",
+      "name": "El graduado",
+      "award": "Mejor Dirección",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060665",
+      "name": "A Man for All Seasons",
+      "award": "Mejor Dirección",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059742",
+      "name": "Sonrisas y Lágrimas",
+      "award": "Mejor Dirección",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058385",
+      "name": "My Fair Lady",
+      "award": "Mejor Dirección",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057590",
+      "name": "Tom Jones",
+      "award": "Mejor Dirección",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056172",
+      "name": "Lawrence de Arabia",
+      "award": "Mejor Dirección",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055614",
+      "name": "West Side Story",
+      "award": "Mejor Dirección",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053604",
+      "name": "The Apartment",
+      "award": "Mejor Dirección",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0052618",
+      "name": "Ben-Hur",
+      "award": "Mejor Dirección",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0051658",
+      "name": "Gigi",
+      "award": "Mejor Dirección",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050212",
+      "name": "El puente sobre el río Kwai",
+      "award": "Mejor Dirección",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0049261",
+      "name": "Gigante",
+      "award": "Mejor Dirección",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048356",
+      "name": "Marty",
+      "award": "Mejor Dirección",
+      "year": "1956",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0047296",
+      "name": "On the Waterfront",
+      "award": "Mejor Dirección",
+      "year": "1955",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0045793",
+      "name": "De aquí a la eternidad",
+      "award": "Mejor Dirección",
+      "year": "1954",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0045061",
+      "name": "The Quiet Man",
+      "award": "Mejor Dirección",
+      "year": "1953",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043924",
+      "name": "A Place in the Sun",
+      "award": "Mejor Dirección",
+      "year": "1952",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0042192",
+      "name": "Eva al desnudo",
+      "award": "Mejor Dirección",
+      "year": "1951",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0041587",
+      "name": "Carta a tres esposas",
+      "award": "Mejor Dirección",
+      "year": "1950",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0040897",
+      "name": "El tesoro de Sierra Madre",
+      "award": "Mejor Dirección",
+      "year": "1949",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0039416",
+      "name": "Gentleman's Agreement",
+      "award": "Mejor Dirección",
+      "year": "1948",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036868",
+      "name": "Los mejores años de nuestra vida",
+      "award": "Mejor Dirección",
+      "year": "1947",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0037884",
+      "name": "Días sin huella",
+      "award": "Mejor Dirección",
+      "year": "1946",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036872",
+      "name": "Siguiendo mi camino",
+      "award": "Mejor Dirección",
+      "year": "1945",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0034583",
+      "name": "Casablanca",
+      "award": "Mejor Dirección",
+      "year": "1944",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035093",
+      "name": "La señora Miniver",
+      "award": "Mejor Dirección",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0033729",
+      "name": "¡Qué verde era mi valle!",
+      "award": "Mejor Dirección",
+      "year": "1942",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0032551",
+      "name": "Las uvas de la ira",
+      "award": "Mejor Dirección",
+      "year": "1941",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0031381",
+      "name": "Lo que el viento se llevó",
+      "award": "Mejor Dirección",
+      "year": "1940",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0030993",
+      "name": "You can't take it with you",
+      "award": "Mejor Dirección",
+      "year": "1939",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0028597",
+      "name": "The Awful Truth",
+      "award": "Mejor Dirección",
+      "year": "1938",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0027996",
+      "name": "El secreto de vivir",
+      "award": "Mejor Dirección",
+      "year": "1937",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0026529",
+      "name": "El delator",
+      "award": "Mejor Dirección",
+      "year": "1936",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0025316",
+      "name": "Sucedió una noche",
+      "award": "Mejor Dirección",
+      "year": "1935",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0023876",
+      "name": "Cabalgata",
+      "award": "Mejor Dirección",
+      "year": "1934",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0021635",
+      "name": "Bad Girl",
+      "award": "Mejor Dirección",
+      "year": "1932",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0022397",
+      "name": "Skippy",
+      "award": "Mejor Dirección",
+      "year": "1931",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0020629",
+      "name": "Sin novedad en el frente",
+      "award": "Mejor Dirección",
+      "year": "1930",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0019824",
+      "name": "Trafalgar",
+      "award": "Mejor Dirección",
+      "year": "1930",
+      "decade": "1930s"
+    }
+  ],
+  "Mejor Película Internacional": [
+    {
+      "id": "tt27714581",
+      "name": "Sentimental Value",
+      "award": "Mejor Película Internacional",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt14961016",
+      "name": "Aún estoy aquí (película de 2024)",
+      "award": "Mejor Película Internacional",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt7160372",
+      "name": "The Zone of Interest",
+      "award": "Mejor Película Internacional",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1016150",
+      "name": "Sin novedad en el frente",
+      "award": "Mejor Película Internacional",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt14039582",
+      "name": "Drive My Car",
+      "award": "Mejor Película Internacional",
+      "year": "2022",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt10288566",
+      "name": "Otra ronda",
+      "award": "Mejor Película Internacional",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6751668",
+      "name": "Parásitos",
+      "award": "Mejor Película Internacional",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6155172",
+      "name": "Roma",
+      "award": "Mejor Película Internacional",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5639354",
+      "name": "Una mujer fantástica",
+      "award": "Mejor Película Internacional",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5186714",
+      "name": "El cliente",
+      "award": "Mejor Película Internacional",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3808342",
+      "name": "El hijo de Saúl",
+      "award": "Mejor Película Internacional",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2718492",
+      "name": "Ida",
+      "award": "Mejor Película Internacional",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2358891",
+      "name": "La gran belleza",
+      "award": "Mejor Película Internacional",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1602620",
+      "name": "Amor",
+      "award": "Mejor Película Internacional",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1832382",
+      "name": "A Separation",
+      "award": "Mejor Película Internacional",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1340107",
+      "name": "Hævnen",
+      "award": "Mejor Película Internacional",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1305806",
+      "name": "El secreto de sus ojos",
+      "award": "Mejor Película Internacional",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1069238",
+      "name": "Okuribito",
+      "award": "Mejor Película Internacional",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0813547",
+      "name": "Los falsificadores",
+      "award": "Mejor Película Internacional",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0405094",
+      "name": "La vida de los otros",
+      "award": "Mejor Película Internacional",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0468565",
+      "name": "Tsotsi",
+      "award": "Mejor Película Internacional",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0369702",
+      "name": "Mar adentro",
+      "award": "Mejor Película Internacional",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0338135",
+      "name": "Las invasiones bárbaras",
+      "award": "Mejor Película Internacional",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0161860",
+      "name": "Nirgendwo in Afrika",
+      "award": "Mejor Película Internacional",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0283509",
+      "name": "No Man's Land",
+      "award": "Mejor Película Internacional",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0190332",
+      "name": "Wo hu cang long",
+      "award": "Mejor Película Internacional",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0185125",
+      "name": "Todo sobre mi madre",
+      "award": "Mejor Película Internacional",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0118799",
+      "name": "La vida es bella",
+      "award": "Mejor Película Internacional",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0119448",
+      "name": "Carácter",
+      "award": "Mejor Película Internacional",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116790",
+      "name": "Kolya",
+      "award": "Mejor Película Internacional",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112379",
+      "name": "Antonia",
+      "award": "Mejor Película Internacional",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0111579",
+      "name": "Quemado por el sol",
+      "award": "Mejor Película Internacional",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0103791",
+      "name": "Belle Époque",
+      "award": "Mejor Película Internacional",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0104507",
+      "name": "Indochina",
+      "award": "Mejor Película Internacional",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102426",
+      "name": "Mediterráneo",
+      "award": "Mejor Película Internacional",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0100470",
+      "name": "Viaje a la esperanza",
+      "award": "Mejor Película Internacional",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095765",
+      "name": "Cinema Paradiso",
+      "award": "Mejor Película Internacional",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0093713",
+      "name": "Pelle el conquistador",
+      "award": "Mejor Película Internacional",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0092603",
+      "name": "El festín de Babette",
+      "award": "Mejor Película Internacional",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0090576",
+      "name": "El asalto",
+      "award": "Mejor Película Internacional",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089276",
+      "name": "La Historia Oficial",
+      "award": "Mejor Película Internacional",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0087144",
+      "name": "La diagonal del loco",
+      "award": "Mejor Película Internacional",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083922",
+      "name": "Fanny y Alexander",
+      "award": "Mejor Película Internacional",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0084874",
+      "name": "Volver a empezar",
+      "award": "Mejor Película Internacional",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082736",
+      "name": "Mefisto",
+      "award": "Mejor Película Internacional",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0079579",
+      "name": "Moscú no cree en las lágrimas",
+      "award": "Mejor Película Internacional",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078875",
+      "name": "El tambor de hojalata",
+      "award": "Mejor Película Internacional",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078122",
+      "name": "¿Quiere ser el amante de mi mujer?",
+      "award": "Mejor Película Internacional",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0076348",
+      "name": "Madame Rosa",
+      "award": "Mejor Película Internacional",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0074972",
+      "name": "La victoire en chantant",
+      "award": "Mejor Película Internacional",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071411",
+      "name": "Dersu Uzala",
+      "award": "Mejor Película Internacional",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071129",
+      "name": "Amarcord",
+      "award": "Mejor Película Internacional",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070460",
+      "name": "La noche americana",
+      "award": "Mejor Película Internacional",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068361",
+      "name": "El discreto encanto de la burguesía",
+      "award": "Mejor Película Internacional",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0065777",
+      "name": "El jardín de los Finzi-Contini",
+      "award": "Mejor Película Internacional",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0065889",
+      "name": "Investigación sobre un ciudadano libre de toda sospecha",
+      "award": "Mejor Película Internacional",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0065234",
+      "name": "Z",
+      "award": "Mejor Película Internacional",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063794",
+      "name": "Guerra y paz",
+      "award": "Mejor Película Internacional",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060802",
+      "name": "Trenes rigurosamente vigilados",
+      "award": "Mejor Película Internacional",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061138",
+      "name": "Un hombre y una mujer",
+      "award": "Mejor Película Internacional",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059527",
+      "name": "La tienda de la Calle Mayor",
+      "award": "Mejor Película Internacional",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057171",
+      "name": "Ayer, hoy y mañana",
+      "award": "Mejor Película Internacional",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056801",
+      "name": "8½",
+      "award": "Mejor Película Internacional",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055910",
+      "name": "Sibila",
+      "award": "Mejor Película Internacional",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055499",
+      "name": "Såsom i en spegel",
+      "award": "Mejor Película Internacional",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053976",
+      "name": "El manantial de la doncella",
+      "award": "Mejor Película Internacional",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053146",
+      "name": "Orfeo negro",
+      "award": "Mejor Película Internacional",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0050706",
+      "name": "Mi tío",
+      "award": "Mejor Película Internacional",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050783",
+      "name": "Las noches de Cabiria",
+      "award": "Mejor Película Internacional",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0047528",
+      "name": "La strada",
+      "award": "Mejor Película Internacional",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0040137",
+      "name": "Demasiado tarde",
+      "award": "Mejor Película Internacional",
+      "year": "1951",
+      "decade": "1950s"
+    }
+  ],
+  "Mejor Película Animada": [
+    {
+      "id": "tt14205554",
+      "name": "Las guerreras K-pop",
+      "award": "Mejor Película Animada",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt4772188",
+      "name": "Flow",
+      "award": "Mejor Película Animada",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt8055182",
+      "name": "Kimitachi wa Dō Ikiru ka",
+      "award": "Mejor Película Animada",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1488589",
+      "name": "Pinocho de Guillermo del Toro",
+      "award": "Mejor Película Animada",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt2953050",
+      "name": "Encanto",
+      "award": "Mejor Película Animada",
+      "year": "2022",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt2948372",
+      "name": "Soul",
+      "award": "Mejor Película Animada",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1979376",
+      "name": "Toy Story 4",
+      "award": "Mejor Película Animada",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt4633694",
+      "name": "Spider-Man: Un nuevo universo",
+      "award": "Mejor Película Animada",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2380307",
+      "name": "Coco",
+      "award": "Mejor Película Animada",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2948356",
+      "name": "Zootopia",
+      "award": "Mejor Película Animada",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2096673",
+      "name": "Del revés",
+      "award": "Mejor Película Animada",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2245084",
+      "name": "Big Hero 6",
+      "award": "Mejor Película Animada",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2294629",
+      "name": "Frozen",
+      "award": "Mejor Película Animada",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1217209",
+      "name": "Brave",
+      "award": "Mejor Película Animada",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1192628",
+      "name": "Rango",
+      "award": "Mejor Película Animada",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0435761",
+      "name": "Toy Story 3",
+      "award": "Mejor Película Animada",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1049413",
+      "name": "Up",
+      "award": "Mejor Película Animada",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0910970",
+      "name": "WALL•E",
+      "award": "Mejor Película Animada",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0382932",
+      "name": "Ratatouille",
+      "award": "Mejor Película Animada",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0366548",
+      "name": "Happy Feet",
+      "award": "Mejor Película Animada",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0312004",
+      "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "award": "Mejor Película Animada",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0317705",
+      "name": "Los Increíbles",
+      "award": "Mejor Película Animada",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0266543",
+      "name": "Buscando a Nemo",
+      "award": "Mejor Película Animada",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0245429",
+      "name": "El viaje de Chihiro",
+      "award": "Mejor Película Animada",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0126029",
+      "name": "Shrek",
+      "award": "Mejor Película Animada",
+      "year": "2002",
+      "decade": "2000s"
+    }
+  ],
+  "Mejor Guion Original": [
+    {
+      "id": "tt31193180",
+      "name": "Sinners",
+      "award": "Mejor Guion Original",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt28607951",
+      "name": "Anora",
+      "award": "Mejor Guion Original",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6710474",
+      "name": "Everything Everywhere All at Once",
+      "award": "Mejor Guion Original",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt9620292",
+      "name": "Promising Young Woman",
+      "award": "Mejor Guion Original",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6751668",
+      "name": "Parásitos",
+      "award": "Mejor Guion Original",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt6966692",
+      "name": "Green Book",
+      "award": "Mejor Guion Original",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5052448",
+      "name": "Get Out",
+      "award": "Mejor Guion Original",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt4034228",
+      "name": "Manchester by the Sea",
+      "award": "Mejor Guion Original",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1895587",
+      "name": "Spotlight",
+      "award": "Mejor Guion Original",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2562232",
+      "name": "Birdman",
+      "award": "Mejor Guion Original",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1798709",
+      "name": "Her",
+      "award": "Mejor Guion Original",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1853728",
+      "name": "Django desencadenado",
+      "award": "Mejor Guion Original",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1605783",
+      "name": "Midnight in Paris",
+      "award": "Mejor Guion Original",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1504320",
+      "name": "El discurso del rey",
+      "award": "Mejor Guion Original",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0887912",
+      "name": "The Hurt Locker",
+      "award": "Mejor Guion Original",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1013753",
+      "name": "Milk",
+      "award": "Mejor Guion Original",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0467406",
+      "name": "Juno",
+      "award": "Mejor Guion Original",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0449059",
+      "name": "Little Miss Sunshine",
+      "award": "Mejor Guion Original",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0375679",
+      "name": "Crash",
+      "award": "Mejor Guion Original",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0338013",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "award": "Mejor Guion Original",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0335266",
+      "name": "Lost in Translation",
+      "award": "Mejor Guion Original",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0287467",
+      "name": "Hable con ella",
+      "award": "Mejor Guion Original",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0280707",
+      "name": "Gosford Park",
+      "award": "Mejor Guion Original",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0181875",
+      "name": "Casi famosos",
+      "award": "Mejor Guion Original",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0169547",
+      "name": "American Beauty",
+      "award": "Mejor Guion Original",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0138097",
+      "name": "Shakespeare in Love",
+      "award": "Mejor Guion Original",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0119217",
+      "name": "Good Will Hunting",
+      "award": "Mejor Guion Original",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116282",
+      "name": "Fargo",
+      "award": "Mejor Guion Original",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0114814",
+      "name": "The Usual Suspects",
+      "award": "Mejor Guion Original",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0110912",
+      "name": "Pulp Fiction",
+      "award": "Mejor Guion Original",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0107822",
+      "name": "The Piano",
+      "award": "Mejor Guion Original",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0104036",
+      "name": "The Crying Game",
+      "award": "Mejor Guion Original",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0103074",
+      "name": "Thelma y Louise",
+      "award": "Mejor Guion Original",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099653",
+      "name": "Ghost",
+      "award": "Mejor Guion Original",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097165",
+      "name": "Dead Poets Society",
+      "award": "Mejor Guion Original",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095953",
+      "name": "Rain Man",
+      "award": "Mejor Guion Original",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093565",
+      "name": "Hechizo de luna",
+      "award": "Mejor Guion Original",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0091167",
+      "name": "Hannah y sus hermanas",
+      "award": "Mejor Guion Original",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0090329",
+      "name": "Witness",
+      "award": "Mejor Guion Original",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0087921",
+      "name": "En un lugar del corazón",
+      "award": "Mejor Guion Original",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086423",
+      "name": "Tender Mercies",
+      "award": "Mejor Guion Original",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083987",
+      "name": "Gandhi",
+      "award": "Mejor Guion Original",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082158",
+      "name": "Chariots of Fire",
+      "award": "Mejor Guion Original",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0081150",
+      "name": "Melvin y Howard",
+      "award": "Mejor Guion Original",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078902",
+      "name": "Ruptura",
+      "award": "Mejor Guion Original",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077362",
+      "name": "Coming Home",
+      "award": "Mejor Guion Original",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075686",
+      "name": "Annie Hall",
+      "award": "Mejor Guion Original",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0074958",
+      "name": "Network",
+      "award": "Mejor Guion Original",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0072890",
+      "name": "Tarde de perros",
+      "award": "Mejor Guion Original",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071315",
+      "name": "Chinatown",
+      "award": "Mejor Guion Original",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070735",
+      "name": "El golpe",
+      "award": "Mejor Guion Original",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068334",
+      "name": "El candidato",
+      "award": "Mejor Guion Original",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067217",
+      "name": "Anatomía de un hospital",
+      "award": "Mejor Guion Original",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066206",
+      "name": "Patton",
+      "award": "Mejor Guion Original",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064115",
+      "name": "Butch Cassidy and the Sundance Kid",
+      "award": "Mejor Guion Original",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063462",
+      "name": "Los productores",
+      "award": "Mejor Guion Original",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061735",
+      "name": "Guess Who's Coming to Dinner",
+      "award": "Mejor Guion Original",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061138",
+      "name": "Un hombre y una mujer",
+      "award": "Mejor Guion Original",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059084",
+      "name": "Darling",
+      "award": "Mejor Guion Original",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058092",
+      "name": "Father Goose",
+      "award": "Mejor Guion Original",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056085",
+      "name": "La conquista del Oeste",
+      "award": "Mejor Guion Original",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055913",
+      "name": "Divorcio a la italiana",
+      "award": "Mejor Guion Original",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055471",
+      "name": "Esplendor en la hierba",
+      "award": "Mejor Guion Original",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053604",
+      "name": "The Apartment",
+      "award": "Mejor Guion Original",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053172",
+      "name": "Pillow Talk",
+      "award": "Mejor Guion Original",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0051525",
+      "name": "Fugitivos",
+      "award": "Mejor Guion Original",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050306",
+      "name": "Designing Woman",
+      "award": "Mejor Guion Original",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048980",
+      "name": "Le ballon rouge",
+      "award": "Mejor Guion Original",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048210",
+      "name": "Melodía interrumpida",
+      "award": "Mejor Guion Original",
+      "year": "1956",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0047296",
+      "name": "On the Waterfront",
+      "award": "Mejor Guion Original",
+      "year": "1955",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0046435",
+      "name": "Titanic",
+      "award": "Mejor Guion Original",
+      "year": "1954",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0044829",
+      "name": "Oro en barras",
+      "award": "Mejor Guion Original",
+      "year": "1953",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043278",
+      "name": "An american in Paris",
+      "award": "Mejor Guion Original",
+      "year": "1952",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043014",
+      "name": "Sunset Boulevard",
+      "award": "Mejor Guion Original",
+      "year": "1951",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0041163",
+      "name": "Fuego en la nieve",
+      "award": "Mejor Guion Original",
+      "year": "1950",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0039169",
+      "name": "The Bachelor and the Bobby-Soxer",
+      "award": "Mejor Guion Original",
+      "year": "1948",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0038924",
+      "name": "El séptimo velo",
+      "award": "Mejor Guion Original",
+      "year": "1947",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0037899",
+      "name": "Marie-Louise",
+      "award": "Mejor Guion Original",
+      "year": "1946",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0037465",
+      "name": "Wilson",
+      "award": "Mejor Guion Original",
+      "year": "1945",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036277",
+      "name": "Pobre princesita",
+      "award": "Mejor Guion Original",
+      "year": "1944",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035567",
+      "name": "La mujer del año",
+      "award": "Mejor Guion Original",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0033467",
+      "name": "Ciudadano Kane",
+      "award": "Mejor Guion Original",
+      "year": "1942",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0032554",
+      "name": "El gran McGinty",
+      "award": "Mejor Guion Original",
+      "year": "1941",
+      "decade": "1940s"
+    }
+  ],
+  "Mejor Guion Adaptado": [
+    {
+      "id": "tt30144839",
+      "name": "Una batalla tras otra",
+      "award": "Mejor Guion Adaptado",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt13669038",
+      "name": "Women Talking",
+      "award": "Mejor Guion Adaptado",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt10272386",
+      "name": "The Father",
+      "award": "Mejor Guion Adaptado",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt2584384",
+      "name": "Jojo Rabbit",
+      "award": "Mejor Guion Adaptado",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt5726616",
+      "name": "Call Me by Your Name",
+      "award": "Mejor Guion Adaptado",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt4975722",
+      "name": "Luz de luna",
+      "award": "Mejor Guion Adaptado",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1596363",
+      "name": "La gran apuesta",
+      "award": "Mejor Guion Adaptado",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2084970",
+      "name": "The Imitation Game",
+      "award": "Mejor Guion Adaptado",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2024544",
+      "name": "12 Años de esclavitud",
+      "award": "Mejor Guion Adaptado",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1024648",
+      "name": "Argo",
+      "award": "Mejor Guion Adaptado",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1033575",
+      "name": "Los descendientes",
+      "award": "Mejor Guion Adaptado",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1285016",
+      "name": "The Social Network",
+      "award": "Mejor Guion Adaptado",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0929632",
+      "name": "Precious",
+      "award": "Mejor Guion Adaptado",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1010048",
+      "name": "Slumdog Millionaire",
+      "award": "Mejor Guion Adaptado",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0477348",
+      "name": "No Country for Old Men",
+      "award": "Mejor Guion Adaptado",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0407887",
+      "name": "Los infiltrados",
+      "award": "Mejor Guion Adaptado",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0388795",
+      "name": "Brokeback Mountain",
+      "award": "Mejor Guion Adaptado",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0375063",
+      "name": "Entre copas",
+      "award": "Mejor Guion Adaptado",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167260",
+      "name": "El Señor de los Anillos: el retorno del Rey",
+      "award": "Mejor Guion Adaptado",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0253474",
+      "name": "El pianista",
+      "award": "Mejor Guion Adaptado",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0268978",
+      "name": "A Beautiful Mind",
+      "award": "Mejor Guion Adaptado",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0181865",
+      "name": "Traffic",
+      "award": "Mejor Guion Adaptado",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0124315",
+      "name": "The Cider House Rules",
+      "award": "Mejor Guion Adaptado",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120684",
+      "name": "Dioses y monstruos",
+      "award": "Mejor Guion Adaptado",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0119488",
+      "name": "L. A. Confidential",
+      "award": "Mejor Guion Adaptado",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0117666",
+      "name": "Sling Blade",
+      "award": "Mejor Guion Adaptado",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0114388",
+      "name": "Sense and Sensibility",
+      "award": "Mejor Guion Adaptado",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "award": "Mejor Guion Adaptado",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0108052",
+      "name": "La lista de Schindler",
+      "award": "Mejor Guion Adaptado",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0104454",
+      "name": "Howards End",
+      "award": "Mejor Guion Adaptado",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102926",
+      "name": "The Silence of the Lambs",
+      "award": "Mejor Guion Adaptado",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099348",
+      "name": "Dances with Wolves",
+      "award": "Mejor Guion Adaptado",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097239",
+      "name": "Driving Miss Daisy",
+      "award": "Mejor Guion Adaptado",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0094947",
+      "name": "Dangerous Liaisons",
+      "award": "Mejor Guion Adaptado",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093389",
+      "name": "El último emperador",
+      "award": "Mejor Guion Adaptado",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0091867",
+      "name": "Una habitación con vistas",
+      "award": "Mejor Guion Adaptado",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089755",
+      "name": "Out of Africa",
+      "award": "Mejor Guion Adaptado",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086879",
+      "name": "Amadeus",
+      "award": "Mejor Guion Adaptado",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086425",
+      "name": "La fuerza del cariño",
+      "award": "Mejor Guion Adaptado",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0084335",
+      "name": "Desaparecido",
+      "award": "Mejor Guion Adaptado",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082846",
+      "name": "On Golden Pond",
+      "award": "Mejor Guion Adaptado",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0081283",
+      "name": "Ordinary People",
+      "award": "Mejor Guion Adaptado",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0079417",
+      "name": "Kramer vs. Kramer",
+      "award": "Mejor Guion Adaptado",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077928",
+      "name": "Midnight Express",
+      "award": "Mejor Guion Adaptado",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0076245",
+      "name": "Julia",
+      "award": "Mejor Guion Adaptado",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0074119",
+      "name": "Todos los hombres del presidente",
+      "award": "Mejor Guion Adaptado",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0073486",
+      "name": "Alguien voló sobre el nido del cuco",
+      "award": "Mejor Guion Adaptado",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071562",
+      "name": "The Godfather Part II",
+      "award": "Mejor Guion Adaptado",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070047",
+      "name": "El exorcista",
+      "award": "Mejor Guion Adaptado",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068646",
+      "name": "El padrino",
+      "award": "Mejor Guion Adaptado",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067116",
+      "name": "The French Connection",
+      "award": "Mejor Guion Adaptado",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066026",
+      "name": "MASH",
+      "award": "Mejor Guion Adaptado",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064665",
+      "name": "Midnight Cowboy",
+      "award": "Mejor Guion Adaptado",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063227",
+      "name": "El león en invierno",
+      "award": "Mejor Guion Adaptado",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061811",
+      "name": "In the Heat of the Night",
+      "award": "Mejor Guion Adaptado",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060665",
+      "name": "A Man for All Seasons",
+      "award": "Mejor Guion Adaptado",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059113",
+      "name": "Doctor Zhivago",
+      "award": "Mejor Guion Adaptado",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057877",
+      "name": "Becket",
+      "award": "Mejor Guion Adaptado",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057590",
+      "name": "Tom Jones",
+      "award": "Mejor Guion Adaptado",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056592",
+      "name": "Para matar a un ruiseñor",
+      "award": "Mejor Guion Adaptado",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055031",
+      "name": "Judgment at Nuremberg",
+      "award": "Mejor Guion Adaptado",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053793",
+      "name": "Elmer Gantry",
+      "award": "Mejor Guion Adaptado",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053226",
+      "name": "Un lugar en la cumbre",
+      "award": "Mejor Guion Adaptado",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0051658",
+      "name": "Gigi",
+      "award": "Mejor Guion Adaptado",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050212",
+      "name": "El puente sobre el río Kwai",
+      "award": "Mejor Guion Adaptado",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048960",
+      "name": "La vuelta al mundo en ochenta días",
+      "award": "Mejor Guion Adaptado",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048356",
+      "name": "Marty",
+      "award": "Mejor Guion Adaptado",
+      "year": "1956",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0046874",
+      "name": "La angustia de vivir",
+      "award": "Mejor Guion Adaptado",
+      "year": "1955",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0045793",
+      "name": "De aquí a la eternidad",
+      "award": "Mejor Guion Adaptado",
+      "year": "1954",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0044391",
+      "name": "Cautivos del mal",
+      "award": "Mejor Guion Adaptado",
+      "year": "1953",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043924",
+      "name": "A Place in the Sun",
+      "award": "Mejor Guion Adaptado",
+      "year": "1952",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0042192",
+      "name": "Eva al desnudo",
+      "award": "Mejor Guion Adaptado",
+      "year": "1951",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0041587",
+      "name": "Carta a tres esposas",
+      "award": "Mejor Guion Adaptado",
+      "year": "1950",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0040897",
+      "name": "El tesoro de Sierra Madre",
+      "award": "Mejor Guion Adaptado",
+      "year": "1949",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0039628",
+      "name": "Miracle on 34th Street",
+      "award": "Mejor Guion Adaptado",
+      "year": "1948",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036868",
+      "name": "Los mejores años de nuestra vida",
+      "award": "Mejor Guion Adaptado",
+      "year": "1947",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0037884",
+      "name": "Días sin huella",
+      "award": "Mejor Guion Adaptado",
+      "year": "1946",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036872",
+      "name": "Siguiendo mi camino",
+      "award": "Mejor Guion Adaptado",
+      "year": "1945",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0034583",
+      "name": "Casablanca",
+      "award": "Mejor Guion Adaptado",
+      "year": "1944",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035093",
+      "name": "La señora Miniver",
+      "award": "Mejor Guion Adaptado",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0033712",
+      "name": "Aqui viene Mr. Jordan",
+      "award": "Mejor Guion Adaptado",
+      "year": "1942",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0032904",
+      "name": "The Philadelphia Story",
+      "award": "Mejor Guion Adaptado",
+      "year": "1941",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0031381",
+      "name": "Lo que el viento se llevó",
+      "award": "Mejor Guion Adaptado",
+      "year": "1940",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0030637",
+      "name": "Pigmalión",
+      "award": "Mejor Guion Adaptado",
+      "year": "1939",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0029146",
+      "name": "The Life of Emile Zola",
+      "award": "Mejor Guion Adaptado",
+      "year": "1938",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0028313",
+      "name": "The Story of Louis Pasteur",
+      "award": "Mejor Guion Adaptado",
+      "year": "1937",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0026529",
+      "name": "El delator",
+      "award": "Mejor Guion Adaptado",
+      "year": "1936",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0025316",
+      "name": "Sucedió una noche",
+      "award": "Mejor Guion Adaptado",
+      "year": "1935",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0024264",
+      "name": "Little Women",
+      "award": "Mejor Guion Adaptado",
+      "year": "1934",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0021635",
+      "name": "Bad Girl",
+      "award": "Mejor Guion Adaptado",
+      "year": "1932",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0021746",
+      "name": "Cimarrón",
+      "award": "Mejor Guion Adaptado",
+      "year": "1931",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0018379",
+      "name": "El séptimo cielo",
+      "award": "Mejor Guion Adaptado",
+      "year": "1929",
+      "decade": "1920s"
+    }
+  ],
+  "Mejor Fotografía": [
+    {
+      "id": "tt31193180",
+      "name": "Sinners",
+      "award": "Mejor Fotografía",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt8999762",
+      "name": "The Brutalist",
+      "award": "Mejor Fotografía",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1016150",
+      "name": "Sin novedad en el frente",
+      "award": "Mejor Fotografía",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1160419",
+      "name": "Dune",
+      "award": "Mejor Fotografía",
+      "year": "2022",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt8579674",
+      "name": "1917",
+      "award": "Mejor Fotografía",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "award": "Mejor Fotografía",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3783958",
+      "name": "La La Land",
+      "award": "Mejor Fotografía",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1663202",
+      "name": "The Revenant",
+      "award": "Mejor Fotografía",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2562232",
+      "name": "Birdman",
+      "award": "Mejor Fotografía",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "award": "Mejor Fotografía",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0454876",
+      "name": "Life of Pi",
+      "award": "Mejor Fotografía",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0970179",
+      "name": "Hugo",
+      "award": "Mejor Fotografía",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1375666",
+      "name": "Inception",
+      "award": "Mejor Fotografía",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0499549",
+      "name": "Avatar",
+      "award": "Mejor Fotografía",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1010048",
+      "name": "Slumdog Millionaire",
+      "award": "Mejor Fotografía",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0469494",
+      "name": "There Will Be Blood",
+      "award": "Mejor Fotografía",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0457430",
+      "name": "El laberinto del fauno",
+      "award": "Mejor Fotografía",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0397535",
+      "name": "Memorias de una geisha",
+      "award": "Mejor Fotografía",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0338751",
+      "name": "El aviador",
+      "award": "Mejor Fotografía",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0311113",
+      "name": "Master and Commander: The Far Side of the World",
+      "award": "Mejor Fotografía",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0257044",
+      "name": "Camino a la perdición",
+      "award": "Mejor Fotografía",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120737",
+      "name": "El Señor de los Anillos: la Comunidad del Anillo",
+      "award": "Mejor Fotografía",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0169547",
+      "name": "American Beauty",
+      "award": "Mejor Fotografía",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120815",
+      "name": "Salvar al soldado Ryan",
+      "award": "Mejor Fotografía",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0120338",
+      "name": "Titanic",
+      "award": "Mejor Fotografía",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116209",
+      "name": "El paciente inglés",
+      "award": "Mejor Fotografía",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112573",
+      "name": "Braveheart",
+      "award": "Mejor Fotografía",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0110322",
+      "name": "Leyendas de pasión",
+      "award": "Mejor Fotografía",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0108052",
+      "name": "La lista de Schindler",
+      "award": "Mejor Fotografía",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0105265",
+      "name": "A River Runs Through It",
+      "award": "Mejor Fotografía",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102138",
+      "name": "JFK",
+      "award": "Mejor Fotografía",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099348",
+      "name": "Dances with Wolves",
+      "award": "Mejor Fotografía",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097441",
+      "name": "Glory",
+      "award": "Mejor Fotografía",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095647",
+      "name": "Mississippi Burning",
+      "award": "Mejor Fotografía",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093389",
+      "name": "El último emperador",
+      "award": "Mejor Fotografía",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0091530",
+      "name": "La misión",
+      "award": "Mejor Fotografía",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089755",
+      "name": "Out of Africa",
+      "award": "Mejor Fotografía",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0087553",
+      "name": "The Killing Fields",
+      "award": "Mejor Fotografía",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083922",
+      "name": "Fanny y Alexander",
+      "award": "Mejor Fotografía",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083987",
+      "name": "Gandhi",
+      "award": "Mejor Fotografía",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082979",
+      "name": "Reds",
+      "award": "Mejor Fotografía",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0080009",
+      "name": "Tess",
+      "award": "Mejor Fotografía",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078788",
+      "name": "Apocalypse Now",
+      "award": "Mejor Fotografía",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077405",
+      "name": "Days of Heaven",
+      "award": "Mejor Fotografía",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075860",
+      "name": "Close Encounters of the Third Kind",
+      "award": "Mejor Fotografía",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0074235",
+      "name": "Esta tierra es mi tierra",
+      "award": "Mejor Fotografía",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0072684",
+      "name": "Barry Lyndon",
+      "award": "Mejor Fotografía",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0072308",
+      "name": "The Towering Inferno",
+      "award": "Mejor Fotografía",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0069467",
+      "name": "Gritos y susurros",
+      "award": "Mejor Fotografía",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068327",
+      "name": "Cabaret",
+      "award": "Mejor Fotografía",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067093",
+      "name": "El violinista en el tejado",
+      "award": "Mejor Fotografía",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066319",
+      "name": "La hija de Ryan",
+      "award": "Mejor Fotografía",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064115",
+      "name": "Butch Cassidy and the Sundance Kid",
+      "award": "Mejor Fotografía",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063518",
+      "name": "Romeo y Julieta",
+      "award": "Mejor Fotografía",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0061418",
+      "name": "Bonnie y Clyde",
+      "award": "Mejor Fotografía",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0050212",
+      "name": "El puente sobre el río Kwai",
+      "award": "Mejor Fotografía",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0030202",
+      "name": "El gran vals",
+      "award": "Mejor Fotografía",
+      "year": "1939",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0028944",
+      "name": "La buena tierra",
+      "award": "Mejor Fotografía",
+      "year": "1938",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0027300",
+      "name": "Anthony Adverse",
+      "award": "Mejor Fotografía",
+      "year": "1937",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0026714",
+      "name": "El sueño de una noche de verano",
+      "award": "Mejor Fotografía",
+      "year": "1936",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0024991",
+      "name": "Cleopatra",
+      "award": "Mejor Fotografía",
+      "year": "1935",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0022879",
+      "name": "Adiós a las armas",
+      "award": "Mejor Fotografía",
+      "year": "1934",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0023458",
+      "name": "El expreso de Shanghai",
+      "award": "Mejor Fotografía",
+      "year": "1932",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0022458",
+      "name": "Tabú",
+      "award": "Mejor Fotografía",
+      "year": "1931",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0020594",
+      "name": "Con Byrd en el Polo Sur",
+      "award": "Mejor Fotografía",
+      "year": "1930",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0019574",
+      "name": "Sombras blancas en los mares del sur",
+      "award": "Mejor Fotografía",
+      "year": "1930",
+      "decade": "1930s"
+    },
+    {
+      "id": "tt0018455",
+      "name": "Amanecer",
+      "award": "Mejor Fotografía",
+      "year": "1929",
+      "decade": "1920s"
+    }
+  ],
+  "Mejor Documental": [
+    {
+      "id": "tt34965515",
+      "name": "Mr. Nobody Against Putin",
+      "award": "Mejor Documental",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt30953759",
+      "name": "No Other Land",
+      "award": "Mejor Documental",
+      "year": "2025",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt24082438",
+      "name": "20 días en Mariúpol",
+      "award": "Mejor Documental",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt17041964",
+      "name": "Navalny",
+      "award": "Mejor Documental",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt12888462",
+      "name": "Mi maestro el pulpo",
+      "award": "Mejor Documental",
+      "year": "2021",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt9351980",
+      "name": "American Factory",
+      "award": "Mejor Documental",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt7775622",
+      "name": "Free Solo",
+      "award": "Mejor Documental",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt6333060",
+      "name": "Ícaro",
+      "award": "Mejor Documental",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt5275892",
+      "name": "O.J.: Made in America",
+      "award": "Mejor Documental",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2870648",
+      "name": "Amy",
+      "award": "Mejor Documental",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt4044364",
+      "name": "Citizenfour",
+      "award": "Mejor Documental",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2396566",
+      "name": "20 Feet from Stardom",
+      "award": "Mejor Documental",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2125608",
+      "name": "Searching for Sugar Man",
+      "award": "Mejor Documental",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1860355",
+      "name": "Imbatidos",
+      "award": "Mejor Documental",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1645089",
+      "name": "Inside Job",
+      "award": "Mejor Documental",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1313104",
+      "name": "The Cove",
+      "award": "Mejor Documental",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1155592",
+      "name": "Man on Wire",
+      "award": "Mejor Documental",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0854678",
+      "name": "Taxi to the Dark Side",
+      "award": "Mejor Documental",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0497116",
+      "name": "Una verdad incómoda",
+      "award": "Mejor Documental",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0428803",
+      "name": "La marche de l'empereur",
+      "award": "Mejor Documental",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0388789",
+      "name": "Los Niños del Barrio Rojo",
+      "award": "Mejor Documental",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0317910",
+      "name": "The Fog of War",
+      "award": "Mejor Documental",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0310793",
+      "name": "Bowling for Columbine",
+      "award": "Mejor Documental",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0307197",
+      "name": "Un culpable ideal",
+      "award": "Mejor Documental",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0248912",
+      "name": "Into the Arms of Strangers: Stories of the Kindertransport",
+      "award": "Mejor Documental",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0230591",
+      "name": "Un día en septiembre",
+      "award": "Mejor Documental",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0174852",
+      "name": "The Last Days",
+      "award": "Mejor Documental",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0119561",
+      "name": "The Long Way Home",
+      "award": "Mejor Documental",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0118147",
+      "name": "When We Were Kings",
+      "award": "Mejor Documental",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112373",
+      "name": "Recordando a Ana Frank",
+      "award": "Mejor Documental",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0110480",
+      "name": "Maya Lin: A Strong Clear Vision",
+      "award": "Mejor Documental",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0107177",
+      "name": "I Am a Promise: The Children of Stanton Elementary School",
+      "award": "Mejor Documental",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0105089",
+      "name": "The Panama Deception",
+      "award": "Mejor Documental",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0102114",
+      "name": "In the Shadow of the Stars",
+      "award": "Mejor Documental",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099028",
+      "name": "American Dream",
+      "award": "Mejor Documental",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097099",
+      "name": "Common threads: Stories from the quilt",
+      "award": "Mejor Documental",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095341",
+      "name": "Hotel Terminus: The Life and Times of Klaus Barbie",
+      "award": "Mejor Documental",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0094119",
+      "name": "The Algonquin Round Table: The Ten Year Lunch",
+      "award": "Mejor Documental",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0088740",
+      "name": "Artie Shaw: Time Is All You've Got",
+      "award": "Mejor Documental",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0090965",
+      "name": "Down and Out in America",
+      "award": "Mejor Documental",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0088857",
+      "name": "Broken Rainbow",
+      "award": "Mejor Documental",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0085655",
+      "name": "He Makes Me Feel Like Dancin'",
+      "award": "Mejor Documental",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0084185",
+      "name": "Just Another Missing Kid",
+      "award": "Mejor Documental",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082443",
+      "name": "Genocidio",
+      "award": "Mejor Documental",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0080762",
+      "name": "From Mao to Mozart: Isaac Stern in China",
+      "award": "Mejor Documental",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078850",
+      "name": "El mejor de los muchachos",
+      "award": "Mejor Documental",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078205",
+      "name": "Straight scared",
+      "award": "Mejor Documental",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0076918",
+      "name": "Who Are the DeBolts? And Where Did They Get Nineteen Kids?",
+      "award": "Mejor Documental",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0073340",
+      "name": "The Man Who Skied Down Everest",
+      "award": "Mejor Documental",
+      "year": "1976",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0071604",
+      "name": "Hearts and Minds",
+      "award": "Mejor Documental",
+      "year": "1975",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0070135",
+      "name": "The Great American Cowboy",
+      "award": "Mejor Documental",
+      "year": "1974",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0068924",
+      "name": "Marjoe",
+      "award": "Mejor Documental",
+      "year": "1973",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0067197",
+      "name": "Los herederos de la tierra",
+      "award": "Mejor Documental",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064043",
+      "name": "Arthur Rubinstein (El amor a la vida)",
+      "award": "Mejor Documental",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0063160",
+      "name": "Journey Into Self",
+      "award": "Mejor Documental",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0062515",
+      "name": "Young Americans",
+      "award": "Mejor Documental",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0062244",
+      "name": "La sección Anderson",
+      "award": "Mejor Documental",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059894",
+      "name": "El juego de la guerra",
+      "award": "Mejor Documental",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059145",
+      "name": "The Eleanor Roosevelt Story",
+      "award": "Mejor Documental",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058364",
+      "name": "El mundo sin sol",
+      "award": "Mejor Documental",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057459",
+      "name": "Robert Frost: A Lover's Quarrel with the World",
+      "award": "Mejor Documental",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0055801",
+      "name": "Black Fox: The True Story of Adolf Hitler",
+      "award": "Mejor Documental",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053714",
+      "name": "Cielo arriba, lodo abajo",
+      "award": "Mejor Documental",
+      "year": "1962",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0054993",
+      "name": "The Horse with the Flying Tail",
+      "award": "Mejor Documental",
+      "year": "1961",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0053268",
+      "name": "Al este del Congo",
+      "award": "Mejor Documental",
+      "year": "1960",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0052389",
+      "name": "White Wilderness",
+      "award": "Mejor Documental",
+      "year": "1959",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0050109",
+      "name": "Albert Schweitzer",
+      "award": "Mejor Documental",
+      "year": "1958",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0049518",
+      "name": "El mundo del silencio",
+      "award": "Mejor Documental",
+      "year": "1957",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0048157",
+      "name": "The Unconquered",
+      "award": "Mejor Documental",
+      "year": "1956",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0047642",
+      "name": "The Vanishing Prairie",
+      "award": "Mejor Documental",
+      "year": "1955",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0046008",
+      "name": "El desierto viviente",
+      "award": "Mejor Documental",
+      "year": "1954",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0044009",
+      "name": "El mar que nos rodea",
+      "award": "Mejor Documental",
+      "year": "1953",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0042650",
+      "name": "Kon-Tiki: El documental",
+      "award": "Mejor Documental",
+      "year": "1952",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0043050",
+      "name": "The Titan",
+      "award": "Mejor Documental",
+      "year": "1951",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0041283",
+      "name": "Daybreak in Udi",
+      "award": "Mejor Documental",
+      "year": "1950",
+      "decade": "1950s"
+    },
+    {
+      "id": "tt0040767",
+      "name": "The Secret Land",
+      "award": "Mejor Documental",
+      "year": "1949",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0040285",
+      "name": "Design for Death",
+      "award": "Mejor Documental",
+      "year": "1948",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0038192",
+      "name": "La verdadera gloria",
+      "award": "Mejor Documental",
+      "year": "1946",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0036823",
+      "name": "The Fighting Lady",
+      "award": "Mejor Documental",
+      "year": "1945",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035796",
+      "name": "Victoria en el desierto",
+      "award": "Mejor Documental",
+      "year": "1944",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0034951",
+      "name": "Kokoda Frontline",
+      "award": "Mejor Documental",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035085",
+      "name": "Moscú contraataca",
+      "award": "Mejor Documental",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0035209",
+      "name": "Prelude to War",
+      "award": "Mejor Documental",
+      "year": "1943",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0034498",
+      "name": "The Battle of Midway",
+      "award": "Mejor Documental",
+      "year": "1943",
+      "decade": "1940s"
+    }
+  ],
+  "Mejor Banda Sonora": [
+    {
+      "id": "tt31193180",
+      "name": "Sinners",
+      "award": "Mejor Banda Sonora",
+      "year": "2026",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt8999762",
+      "name": "The Brutalist",
+      "award": "Mejor Banda Sonora",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1016150",
+      "name": "Sin novedad en el frente",
+      "award": "Mejor Banda Sonora",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1160419",
+      "name": "Dune",
+      "award": "Mejor Banda Sonora",
+      "year": "2022",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt7286456",
+      "name": "Joker",
+      "award": "Mejor Banda Sonora",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt5580390",
+      "name": "La forma del agua",
+      "award": "Mejor Banda Sonora",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3783958",
+      "name": "La La Land",
+      "award": "Mejor Banda Sonora",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3460252",
+      "name": "Los odiosos ocho",
+      "award": "Mejor Banda Sonora",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt2278388",
+      "name": "El Gran Hotel Budapest",
+      "award": "Mejor Banda Sonora",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "award": "Mejor Banda Sonora",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0454876",
+      "name": "Life of Pi",
+      "award": "Mejor Banda Sonora",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1655442",
+      "name": "The Artist",
+      "award": "Mejor Banda Sonora",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1285016",
+      "name": "The Social Network",
+      "award": "Mejor Banda Sonora",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1049413",
+      "name": "Up",
+      "award": "Mejor Banda Sonora",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1010048",
+      "name": "Slumdog Millionaire",
+      "award": "Mejor Banda Sonora",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0783233",
+      "name": "Atonement",
+      "award": "Mejor Banda Sonora",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0449467",
+      "name": "Babel",
+      "award": "Mejor Banda Sonora",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0388795",
+      "name": "Brokeback Mountain",
+      "award": "Mejor Banda Sonora",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0308644",
+      "name": "Finding Neverland",
+      "award": "Mejor Banda Sonora",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167260",
+      "name": "El Señor de los Anillos: el retorno del Rey",
+      "award": "Mejor Banda Sonora",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120679",
+      "name": "Frida",
+      "award": "Mejor Banda Sonora",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120737",
+      "name": "El Señor de los Anillos: la Comunidad del Anillo",
+      "award": "Mejor Banda Sonora",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120802",
+      "name": "El violín rojo",
+      "award": "Mejor Banda Sonora",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0110357",
+      "name": "El rey león",
+      "award": "Mejor Banda Sonora",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0108052",
+      "name": "La lista de Schindler",
+      "award": "Mejor Banda Sonora",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0103639",
+      "name": "Aladdín",
+      "award": "Mejor Banda Sonora",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0101414",
+      "name": "La bella y la bestia",
+      "award": "Mejor Banda Sonora",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0099348",
+      "name": "Dances with Wolves",
+      "award": "Mejor Banda Sonora",
+      "year": "1991",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0097757",
+      "name": "La sirenita",
+      "award": "Mejor Banda Sonora",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0095638",
+      "name": "Un lugar llamado Milagro",
+      "award": "Mejor Banda Sonora",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093389",
+      "name": "El último emperador",
+      "award": "Mejor Banda Sonora",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0090557",
+      "name": "Round Midnight",
+      "award": "Mejor Banda Sonora",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0089755",
+      "name": "Out of Africa",
+      "award": "Mejor Banda Sonora",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0087892",
+      "name": "Pasaje a la India",
+      "award": "Mejor Banda Sonora",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0086197",
+      "name": "Elegidos para la gloria",
+      "award": "Mejor Banda Sonora",
+      "year": "1984",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083866",
+      "name": "E.T., el extraterrestre",
+      "award": "Mejor Banda Sonora",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082158",
+      "name": "Chariots of Fire",
+      "award": "Mejor Banda Sonora",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0080716",
+      "name": "Fame",
+      "award": "Mejor Banda Sonora",
+      "year": "1981",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0079477",
+      "name": "Un pequeño romance",
+      "award": "Mejor Banda Sonora",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0077928",
+      "name": "Midnight Express",
+      "award": "Mejor Banda Sonora",
+      "year": "1979",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0076759",
+      "name": "Star Wars: Episodio IV - Una nueva esperanza",
+      "award": "Mejor Banda Sonora",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0075005",
+      "name": "La profecía",
+      "award": "Mejor Banda Sonora",
+      "year": "1977",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0065976",
+      "name": "Let It Be",
+      "award": "Mejor Banda Sonora",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066011",
+      "name": "Love Story",
+      "award": "Mejor Banda Sonora",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0062362",
+      "name": "Thoroughly Modern Millie",
+      "award": "Mejor Banda Sonora",
+      "year": "1968",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060182",
+      "name": "Born Free",
+      "award": "Mejor Banda Sonora",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059113",
+      "name": "Doctor Zhivago",
+      "award": "Mejor Banda Sonora",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058331",
+      "name": "Mary Poppins",
+      "award": "Mejor Banda Sonora",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0057590",
+      "name": "Tom Jones",
+      "award": "Mejor Banda Sonora",
+      "year": "1964",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056172",
+      "name": "Lawrence de Arabia",
+      "award": "Mejor Banda Sonora",
+      "year": "1963",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0032910",
+      "name": "Pinocho",
+      "award": "Mejor Banda Sonora",
+      "year": "1941",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0032138",
+      "name": "El mago de Oz",
+      "award": "Mejor Banda Sonora",
+      "year": "1940",
+      "decade": "1940s"
+    },
+    {
+      "id": "tt0029843",
+      "name": "The Adventures of Robin Hood",
+      "award": "Mejor Banda Sonora",
+      "year": "1939",
+      "decade": "1930s"
+    }
+  ],
+  "Mejores Efectos Visuales": [
+    {
+      "id": "tt23289160",
+      "name": "Godzilla Minus One",
+      "award": "Mejores Efectos Visuales",
+      "year": "2024",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1630029",
+      "name": "Avatar: The Way of Water",
+      "award": "Mejores Efectos Visuales",
+      "year": "2023",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt8579674",
+      "name": "1917",
+      "award": "Mejores Efectos Visuales",
+      "year": "2020",
+      "decade": "2020s"
+    },
+    {
+      "id": "tt1213641",
+      "name": "First Man",
+      "award": "Mejores Efectos Visuales",
+      "year": "2019",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "award": "Mejores Efectos Visuales",
+      "year": "2018",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt3040964",
+      "name": "El libro de la selva",
+      "award": "Mejores Efectos Visuales",
+      "year": "2017",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0470752",
+      "name": "Ex Machina",
+      "award": "Mejores Efectos Visuales",
+      "year": "2016",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0816692",
+      "name": "Interstellar",
+      "award": "Mejores Efectos Visuales",
+      "year": "2015",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1454468",
+      "name": "Gravity",
+      "award": "Mejores Efectos Visuales",
+      "year": "2014",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0454876",
+      "name": "Life of Pi",
+      "award": "Mejores Efectos Visuales",
+      "year": "2013",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0970179",
+      "name": "Hugo",
+      "award": "Mejores Efectos Visuales",
+      "year": "2012",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt1375666",
+      "name": "Inception",
+      "award": "Mejores Efectos Visuales",
+      "year": "2011",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0499549",
+      "name": "Avatar",
+      "award": "Mejores Efectos Visuales",
+      "year": "2010",
+      "decade": "2010s"
+    },
+    {
+      "id": "tt0421715",
+      "name": "El curioso caso de Benjamin Button",
+      "award": "Mejores Efectos Visuales",
+      "year": "2009",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0385752",
+      "name": "La brújula dorada",
+      "award": "Mejores Efectos Visuales",
+      "year": "2008",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0383574",
+      "name": "Pirates of the Caribbean: Dead Man's Chest",
+      "award": "Mejores Efectos Visuales",
+      "year": "2007",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0360717",
+      "name": "King Kong",
+      "award": "Mejores Efectos Visuales",
+      "year": "2006",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0316654",
+      "name": "Spider-Man 2",
+      "award": "Mejores Efectos Visuales",
+      "year": "2005",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167260",
+      "name": "El Señor de los Anillos: el retorno del Rey",
+      "award": "Mejores Efectos Visuales",
+      "year": "2004",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0167261",
+      "name": "El Señor de los Anillos: las dos torres",
+      "award": "Mejores Efectos Visuales",
+      "year": "2003",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120737",
+      "name": "El Señor de los Anillos: la Comunidad del Anillo",
+      "award": "Mejores Efectos Visuales",
+      "year": "2002",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0172495",
+      "name": "Gladiator",
+      "award": "Mejores Efectos Visuales",
+      "year": "2001",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0133093",
+      "name": "The Matrix",
+      "award": "Mejores Efectos Visuales",
+      "year": "2000",
+      "decade": "2000s"
+    },
+    {
+      "id": "tt0120889",
+      "name": "Más allá de los sueños",
+      "award": "Mejores Efectos Visuales",
+      "year": "1999",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0120338",
+      "name": "Titanic",
+      "award": "Mejores Efectos Visuales",
+      "year": "1998",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0116629",
+      "name": "Dia de la independencia",
+      "award": "Mejores Efectos Visuales",
+      "year": "1997",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0112431",
+      "name": "Babe",
+      "award": "Mejores Efectos Visuales",
+      "year": "1996",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "award": "Mejores Efectos Visuales",
+      "year": "1995",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0107290",
+      "name": "Parque Jurásico",
+      "award": "Mejores Efectos Visuales",
+      "year": "1994",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0104070",
+      "name": "Death Becomes Her",
+      "award": "Mejores Efectos Visuales",
+      "year": "1993",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0103064",
+      "name": "Terminator 2: el juicio final",
+      "award": "Mejores Efectos Visuales",
+      "year": "1992",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0096754",
+      "name": "The Abyss",
+      "award": "Mejores Efectos Visuales",
+      "year": "1990",
+      "decade": "1990s"
+    },
+    {
+      "id": "tt0096438",
+      "name": "¿Quién engañó a Roger Rabbit?",
+      "award": "Mejores Efectos Visuales",
+      "year": "1989",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0093260",
+      "name": "Innerspace",
+      "award": "Mejores Efectos Visuales",
+      "year": "1988",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0090605",
+      "name": "Aliens, el regreso",
+      "award": "Mejores Efectos Visuales",
+      "year": "1987",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0088933",
+      "name": "Cocoon",
+      "award": "Mejores Efectos Visuales",
+      "year": "1986",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0087469",
+      "name": "Indiana Jones and the Temple of Doom",
+      "award": "Mejores Efectos Visuales",
+      "year": "1985",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0083866",
+      "name": "E.T., el extraterrestre",
+      "award": "Mejores Efectos Visuales",
+      "year": "1983",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0082971",
+      "name": "Raiders of the Lost Ark",
+      "award": "Mejores Efectos Visuales",
+      "year": "1982",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0078748",
+      "name": "Alien, el octavo pasajero",
+      "award": "Mejores Efectos Visuales",
+      "year": "1980",
+      "decade": "1980s"
+    },
+    {
+      "id": "tt0076759",
+      "name": "Star Wars: Episodio IV - Una nueva esperanza",
+      "award": "Mejores Efectos Visuales",
+      "year": "1978",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066817",
+      "name": "Bedknobs and Broomsticks",
+      "award": "Mejores Efectos Visuales",
+      "year": "1972",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0066473",
+      "name": "Tora! Tora! Tora!",
+      "award": "Mejores Efectos Visuales",
+      "year": "1971",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0064639",
+      "name": "Atrapados en el espacio",
+      "award": "Mejores Efectos Visuales",
+      "year": "1970",
+      "decade": "1970s"
+    },
+    {
+      "id": "tt0062622",
+      "name": "2001: A Space Odyssey",
+      "award": "Mejores Efectos Visuales",
+      "year": "1969",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0060397",
+      "name": "Viaje alucinante",
+      "award": "Mejores Efectos Visuales",
+      "year": "1967",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0059800",
+      "name": "Operación Trueno",
+      "award": "Mejores Efectos Visuales",
+      "year": "1966",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0058331",
+      "name": "Mary Poppins",
+      "award": "Mejores Efectos Visuales",
+      "year": "1965",
+      "decade": "1960s"
+    },
+    {
+      "id": "tt0056937",
+      "name": "Cleopatra",
+      "award": "Mejores Efectos Visuales",
+      "year": "1964",
+      "decade": "1960s"
+    }
+  ]
+}
