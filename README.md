@@ -76,4 +76,11 @@ Publicar con GitHub Pages te da una URL `https://` permanente que funciona en **
 npm run refresh
 ```
 
-Este comando ejecuta `scripts/fetch-wikidata.js` y luego regenera `docs/` con `scripts/build-static.js`.
+Este comando ejecuta `scripts/fetch-wikidata.js`, enriquece las vistas previas con `scripts/enrich-meta.js` (sinopsis, calificación, duración, géneros, fondo y logo) y regenera `docs/` con `scripts/build-static.js`.
+
+### Descripciones y géneros en español (opcional con TMDB)
+
+Sin configuración adicional, `npm run enrich` usa **Cinemeta** (en inglés). Si quieres que las sinopsis y géneros de los catálogos salgan en **español** (`es-MX` → respaldo `es-ES` → respaldo Cinemeta), agrega tu clave gratuita de TMDB (v3 API Key o v4 Read Access Token):
+
+- **En GitHub Actions:** ve a **Settings → Secrets and variables → Actions → New repository secret**, créalo como `TMDB_API_KEY` y ejecuta el workflow manualmente (**Actions → Run workflow**).
+- **En local (PowerShell):** `$env:TMDB_API_KEY="TU_CLAVE"; npm run enrich; npm run build`

@@ -33,6 +33,12 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: node scripts/fetch-wikidata.js
 
+      - name: Enriquecer metadatos (TMDB en español si hay clave, respaldo Cinemeta)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/enrich-meta.js
+
       - name: Generar addon estático en docs/
         run: node scripts/build-static.js
 

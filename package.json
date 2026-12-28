@@ -6,8 +6,9 @@
   "scripts": {
     "start": "node addon.js",
     "fetch": "node scripts/fetch-wikidata.js",
+    "enrich": "node scripts/enrich-meta.js",
     "build": "node scripts/build-static.js",
-    "refresh": "node scripts/fetch-wikidata.js && node scripts/build-static.js"
+    "refresh": "node scripts/fetch-wikidata.js && node scripts/enrich-meta.js && node scripts/build-static.js"
   },
   "dependencies": {
     "stremio-addon-sdk": "^1.6.10"
